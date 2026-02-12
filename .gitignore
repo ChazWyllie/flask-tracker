@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual env
+.venv/
+venv/
+
+# Environment secrets
+.env
+.flaskenv
+instance/
+
+# Testing
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
